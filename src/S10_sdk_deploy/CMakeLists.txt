@@ -31,6 +31,18 @@ endif()
 # 警告忽略和编译选项（严格保持 Release -O3 -DNDEBUG -std=gnu++17 -fPIC）
 add_definitions(-w)
 add_compile_options(-fPIC)
+
+# Optional developer-only fast linker switch; production benchmark keeps default ld.bfd.
+set(S10_USE_FAST_LINKER OFF CACHE BOOL "Use mold/lld when available for faster developer iteration")
+if(S10_USE_FAST_LINKER)
+  find_program(S10_MOLD_LINKER mold)
+  find_program(S10_LLD_LINKER ld.lld)
+  if(S10_MOLD_LINKER)
+    add_link_options(-fuse-ld=mold)
+  elseif(S10_LLD_LINKER)
+    add_link_options(-fuse-ld=lld)
+  endif()
+endif()
 if(CMAKE_COMPILER_IS_GNUCXX OR CMAKE_CXX_COMPILER_ID MATCHES "Clang")
   add_compile_options(-fno-canonical-system-headers -pipe)
 endif()

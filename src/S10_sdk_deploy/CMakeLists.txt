@@ -34,9 +34,20 @@ add_compile_options(-fPIC)
 
 # Optional developer-only fast linker switch; production benchmark keeps default ld.bfd.
 set(S10_USE_FAST_LINKER OFF CACHE BOOL "Use mold/lld when available for faster developer iteration")
+option(S10_FAST_INTERFACE_SET "Build only interfaces required by the S10 SDK" OFF)
+option(S10_FAST_DEPLOY_MODE "Deployment-only build that skips optional Python/introspection generators" OFF)
+
+if(S10_FAST_DEPLOY_MODE)
+  # Deployment glue is compiled without expensive optimizer passes; ONNX Runtime and
+  # ROS/rmw shared libraries remain independently optimized. This trades glue-loop
+  # headroom for a much lower cold-build latency.
+  set(CMAKE_C_FLAGS_RELEASE "-O0 -DNDEBUG")
+  set(CMAKE_CXX_FLAGS_RELEASE "-O0 -DNDEBUG")
+endif()
 if(S10_USE_FAST_LINKER)
   find_program(S10_MOLD_LINKER mold)
   find_program(S10_LLD_LINKER ld.lld)
+  find_program(S10_GOLD_LINKER ld.gold)
   if(S10_MOLD_LINKER)
     add_link_options(-fuse-ld=mold)
   elseif(S10_LLD_LINKER)

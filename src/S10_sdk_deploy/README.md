@@ -68,6 +68,19 @@ executable:
 ./scripts/build_s10_gains_only.sh
 ```
 
+For the deployment benchmark without a compiler cache, use the vendored ROSIDL
+path. This keeps the canonical clean-build output for `drdds` inside the SDK and
+installs those exact generated headers and C type-support libraries before
+skipping ROSIDL dispatch:
+
+```bash
+./scripts/build_s10_vendor.sh
+```
+
+The regular fast-development path above still performs code generation and is
+the recommended development workflow. The vendor path is intended for reproducible,
+limited-resource deployment builds.
+
 ## 3. Sim-to-Sim
 
 The simulation workflow requires two terminals with the same `ROS_DOMAIN_ID`.

@@ -1,0 +1,25 @@
+Starting >>> drdds
+--- stderr: drdds
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    S10_FAST_DEPLOY_MODE
+
+
+---
+[Processing: drdds]
+Finished <<< drdds [34.3s]
+Starting >>> s10_sdk_deploy
+--- stderr: s10_sdk_deploy
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    S10_FAST_DEPLOY_MODE
+
+
+---
+[Processing: s10_sdk_deploy]
+Finished <<< s10_sdk_deploy [35.3s]
+
+Summary: 2 packages finished [1min 10s]
+  2 packages had stderr output: drdds s10_sdk_deploy

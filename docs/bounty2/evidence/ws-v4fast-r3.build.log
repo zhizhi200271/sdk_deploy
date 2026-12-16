@@ -1,0 +1,6 @@
+Starting >>> drdds
+Finished <<< drdds [6.92s]
+Starting >>> s10_sdk_deploy
+Finished <<< s10_sdk_deploy [2.89s]
+
+Summary: 2 packages finished [9.96s]

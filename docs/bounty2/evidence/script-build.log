@@ -1,0 +1,331 @@
+Starting >>> drdds
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /work/sdk_deploy-opt/build_benchmark/drdds
+[1/14] Batch generating ROS interfaces (fast IDL parser + compiled EmPy)
+[2/14] Generating C introspection for ROS interfaces
+[3/14] Building C object CMakeFiles/_drdds_obj_drdds__rosidl_typesupport_introspection_c.dir/Unity/unity_0_c.c.o
+[4/14] Generating C type support for eProsima Fast-RTPS
+[5/14] Generating C++ code for ROS interfaces
+[6/14] Generating C code for ROS interfaces
+[7/14] Building CXX object CMakeFiles/_drdds_obj_drdds__rosidl_typesupport_fastrtps_c.dir/Unity/unity_0_cxx.cxx.o
+[8/14] Generating C type support dispatch for ROS interfaces
+[9/14] Building CXX object CMakeFiles/_drdds_obj_drdds__rosidl_typesupport_c.dir/Unity/unity_0_cxx.cxx.o
+[10/14] Building C object CMakeFiles/_drdds_obj_drdds__rosidl_generator_c.dir/Unity/unity_0_c.c.o
+[11/14] Linking C shared library libdrdds__rosidl_generator_c.so
+[12/14] Linking C shared library libdrdds__rosidl_typesupport_introspection_c.so
+[13/14] Linking CXX shared library libdrdds__rosidl_typesupport_c.so
+[14/14] Linking CXX shared library libdrdds__rosidl_typesupport_fastrtps_c.so
+-- Install configuration: "Release"
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/ament_index/resource_index/rosidl_interfaces/drdds
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/imu_data.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/battery_data_value.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/joints_data_value.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/joints_data_cmd.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/imu_data_value.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/steer_value.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/joint_data_cmd.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/battery_data.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/joints_data.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data__struct.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer__functions.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__functions.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__type_support.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/meta_type__struct.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer__type_support.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__functions.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__functions.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data__functions.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data__functions.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer_value__struct.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/meta_type__type_support.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__struct.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__struct.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__struct.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__type_support.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data__type_support.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data__functions.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer_value__functions.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__functions.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data__functions.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data__functions.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__functions.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__type_support.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__functions.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__type_support.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__struct.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data__struct.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data__type_support.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__functions.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__type_support.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__functions.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data__struct.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data__struct.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer_value__functions.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data__type_support.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__type_support.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__functions.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer__struct.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__struct.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__struct.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__functions.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer__functions.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__functions.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data__type_support.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data__functions.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data__functions.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__functions.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/meta_type__functions.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data__functions.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/meta_type__functions.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer_value__type_support.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/joint_data.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/steer.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/meta_type.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/joints_data_cmd_value.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/rosidl_generator_c__visibility_control.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/environment/library_path.sh
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/environment/library_path.dsv
+-- Installing: /work/sdk_deploy-opt/install/drdds/lib/libdrdds__rosidl_generator_c.so
+-- Set runtime path of "/work/sdk_deploy-opt/install/drdds/lib/libdrdds__rosidl_generator_c.so" to ""
+-- Up-to-date: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds
+-- Up-to-date: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Up-to-date: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer_value__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/meta_type__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data__rosidl_typesupport_fastrtps_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/lib/libdrdds__rosidl_typesupport_fastrtps_c.so
+-- Set runtime path of "/work/sdk_deploy-opt/install/drdds/lib/libdrdds__rosidl_typesupport_fastrtps_c.so" to ""
+-- Up-to-date: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds
+-- Up-to-date: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Up-to-date: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__type_support.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_introspection_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer_value__type_support.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/meta_type__type_support.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__rosidl_typesupport_introspection_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__type_support.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer__type_support.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data__type_support.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__type_support.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data__rosidl_typesupport_introspection_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__type_support.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__rosidl_typesupport_introspection_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data__type_support.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data__rosidl_typesupport_introspection_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data__type_support.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/meta_type__rosidl_typesupport_introspection_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__type_support.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data__rosidl_typesupport_introspection_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__rosidl_typesupport_introspection_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__type_support.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data__type_support.c
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer_value__rosidl_typesupport_introspection_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__rosidl_typesupport_introspection_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer__rosidl_typesupport_introspection_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data__rosidl_typesupport_introspection_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__rosidl_typesupport_introspection_c.h
+-- Installing: /work/sdk_deploy-opt/install/drdds/lib/libdrdds__rosidl_typesupport_introspection_c.so
+-- Set runtime path of "/work/sdk_deploy-opt/install/drdds/lib/libdrdds__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /work/sdk_deploy-opt/install/drdds/lib/libdrdds__rosidl_typesupport_c.so
+-- Set runtime path of "/work/sdk_deploy-opt/install/drdds/lib/libdrdds__rosidl_typesupport_c.so" to ""
+-- Up-to-date: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds
+-- Up-to-date: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/joints_data_cmd.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/steer_value.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/joint_data_cmd.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/joints_data_cmd_value.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/imu_data_value.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/battery_data_value.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/joints_data_value.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/steer.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/joints_data.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/joint_data.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/meta_type.hpp
+-- Up-to-date: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data__type_support.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__traits.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer__struct.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__traits.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__type_support.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__type_support.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data__builder.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data__traits.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/meta_type__traits.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data__traits.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data__builder.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer__builder.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer_value__traits.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data__type_support.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__builder.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer_value__struct.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__builder.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer__traits.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data__builder.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data__traits.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__type_support.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__builder.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer_value__builder.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data__builder.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__struct.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__traits.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data__struct.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__struct.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__struct.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data__struct.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__builder.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data__struct.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__builder.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__type_support.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer_value__type_support.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__traits.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/meta_type__struct.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data__type_support.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/steer__type_support.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__type_support.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/meta_type__type_support.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__type_support.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__builder.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data__type_support.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/meta_type__builder.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__struct.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__struct.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/imu_data__struct.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__struct.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__traits.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data__traits.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__traits.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/imu_data.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/include/drdds/drdds/msg/battery_data.hpp
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/MetaType.idl
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/BatteryDataValue.idl
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/ImuDataValue.idl
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/JointData.idl
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/JointDataCmd.idl
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/SteerValue.idl
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/JointsDataValue.idl
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/JointsDataCmdValue.idl
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/BatteryData.idl
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/ImuData.idl
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/Steer.idl
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/JointsData.idl
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/JointsDataCmd.idl
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/MetaType.msg
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/BatteryDataValue.msg
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/ImuDataValue.msg
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/JointData.msg
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/JointDataCmd.msg
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/SteerValue.msg
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/JointsDataValue.msg
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/JointsDataCmdValue.msg
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/BatteryData.msg
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/ImuData.msg
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/Steer.msg
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/JointsData.msg
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/msg/JointsDataCmd.msg
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/ament_index/resource_index/package_run_dependencies/drdds
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/ament_index/resource_index/parent_prefix_path/drdds
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/environment/ament_prefix_path.sh
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/environment/ament_prefix_path.dsv
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/environment/path.sh
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/environment/path.dsv
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/local_setup.bash
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/local_setup.sh
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/local_setup.zsh
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/local_setup.dsv
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/package.dsv
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/ament_index/resource_index/packages/drdds
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/export_drdds__rosidl_generator_cExport.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/export_drdds__rosidl_generator_cExport-release.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/export_drdds__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/export_drdds__rosidl_typesupport_fastrtps_cExport-release.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_introspection_cExport-release.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_cExport.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_cExport-release.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/export_drdds__rosidl_generator_cppExport.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/rosidl_cmake-extras.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/rosidl_cmake_aggregate_target-extras.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/drddsConfig.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/cmake/drddsConfig-version.cmake
+-- Installing: /work/sdk_deploy-opt/install/drdds/share/drdds/package.xml
+Finished <<< drdds [4.70s]
+Starting >>> s10_sdk_deploy
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /work/sdk_deploy-opt/build_benchmark/s10_sdk_deploy
+[1/6] Building CXX object CMakeFiles/rl_deploy.dir/Unity/unity_g2_states_policy_cxx.cxx.o
+[2/6] Building CXX object CMakeFiles/rl_deploy.dir/run_policy/s10_policy_gains.cpp.o
+[3/6] Building CXX object CMakeFiles/rl_deploy.dir/Unity/unity_g3_dds_ros_cxx.cxx.o
+[4/6] Building CXX object CMakeFiles/rl_deploy.dir/Unity/unity_g0_udp_safe_kb_cxx.cxx.o
+[5/6] Building CXX object CMakeFiles/rl_deploy.dir/Unity/unity_g1_gamepad_fsm_cxx.cxx.o
+[6/6] Linking CXX executable rl_deploy
+-- Install configuration: "Release"
+-- Installing: /work/sdk_deploy-opt/install/s10_sdk_deploy/lib/s10_sdk_deploy/rl_deploy
+-- Installing: /work/sdk_deploy-opt/install/s10_sdk_deploy/share/ament_index/resource_index/packages/s10_sdk_deploy
+-- Installing: /work/sdk_deploy-opt/install/s10_sdk_deploy/share/ament_index/resource_index/package_run_dependencies/s10_sdk_deploy
+-- Installing: /work/sdk_deploy-opt/install/s10_sdk_deploy/share/ament_index/resource_index/parent_prefix_path/s10_sdk_deploy
+-- Installing: /work/sdk_deploy-opt/install/s10_sdk_deploy/share/s10_sdk_deploy/environment/ament_prefix_path.sh
+-- Installing: /work/sdk_deploy-opt/install/s10_sdk_deploy/share/s10_sdk_deploy/environment/ament_prefix_path.dsv
+-- Installing: /work/sdk_deploy-opt/install/s10_sdk_deploy/share/s10_sdk_deploy/environment/path.sh
+-- Installing: /work/sdk_deploy-opt/install/s10_sdk_deploy/share/s10_sdk_deploy/environment/path.dsv
+-- Installing: /work/sdk_deploy-opt/install/s10_sdk_deploy/share/s10_sdk_deploy/local_setup.sh
+-- Installing: /work/sdk_deploy-opt/install/s10_sdk_deploy/share/s10_sdk_deploy/local_setup.bash
+-- Installing: /work/sdk_deploy-opt/install/s10_sdk_deploy/share/s10_sdk_deploy/local_setup.zsh
+-- Installing: /work/sdk_deploy-opt/install/s10_sdk_deploy/share/s10_sdk_deploy/local_setup.dsv
+-- Installing: /work/sdk_deploy-opt/install/s10_sdk_deploy/share/s10_sdk_deploy/package.dsv
+-- Installing: /work/sdk_deploy-opt/install/s10_sdk_deploy/share/s10_sdk_deploy/package.xml
+-- Installing: /work/sdk_deploy-opt/install/s10_sdk_deploy/share/s10_sdk_deploy/cmake/s10_sdk_deployConfig.cmake
+-- Installing: /work/sdk_deploy-opt/install/s10_sdk_deploy/share/s10_sdk_deploy/cmake/s10_sdk_deployConfig-version.cmake
+Finished <<< s10_sdk_deploy [2.60s]
+
+Summary: 2 packages finished [7.45s]

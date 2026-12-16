@@ -41,6 +41,8 @@ For the M20S SDK deployment process, please refer to the [M20S SDK Deployment Gu
 
 For the S10 SDK deployment process, please refer to the [S10 SDK Deployment Guide](src/S10_sdk_deploy/README.md).
 
+For the bounty 2 build-speed reproduction, see [S10 build benchmark](docs/bounty2/README.md).
+
 ## 2. Contributors
 
 See the [Contributors](Contributors.md) page for a list of contributors.
@@ -81,6 +83,8 @@ M20S SDK部署流程请查看[M20S SDK部署说明](src/M20S_sdk_deploy/README.m
 - `src/S10_sdk_deploy`：S10 SDK部署的源代码。
 
 S10 SDK部署流程请查看[S10 SDK部署说明](src/S10_sdk_deploy/README.md)。
+
+悬赏2编译加速复现说明见[S10编译加速复现](docs/bounty2/README.md)。
 
 ## 4. 贡献者
 

@@ -1,0 +1,11 @@
+source;share/drdds/hook/cmake_prefix_path.ps1
+source;share/drdds/hook/cmake_prefix_path.dsv
+source;share/drdds/hook/cmake_prefix_path.sh
+source;share/drdds/hook/ld_library_path_lib.ps1
+source;share/drdds/hook/ld_library_path_lib.dsv
+source;share/drdds/hook/ld_library_path_lib.sh
+source;share/drdds/local_setup.bash
+source;share/drdds/local_setup.dsv
+source;share/drdds/local_setup.ps1
+source;share/drdds/local_setup.sh
+source;share/drdds/local_setup.zsh

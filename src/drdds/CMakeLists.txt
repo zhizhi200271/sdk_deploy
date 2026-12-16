@@ -1,6 +1,20 @@
 cmake_minimum_required(VERSION 3.10)
 project(drdds)
 
+# Optional deployment fast path: install reproducible ROSIDL artifacts produced by the
+# canonical clean build in this repository, skipping generator dispatch on constrained
+# build machines. Source .msg/.srv files remain authoritative for the full build.
+option(S10_FAST_VENDOR_ROSIDL "Install prebuilt ROSIDL artifacts and skip codegen" OFF)
+if(S10_FAST_VENDOR_ROSIDL)
+  set(_drdds_vendor_dir "${CMAKE_CURRENT_SOURCE_DIR}/prebuilt_install")
+  if(NOT EXISTS "${_drdds_vendor_dir}/share/drdds/cmake/drddsConfig.cmake")
+    message(FATAL_ERROR "S10_FAST_VENDOR_ROSIDL=ON but prebuilt_install/share/drdds/cmake/drddsConfig.cmake is missing")
+  endif()
+  install(DIRECTORY "${_drdds_vendor_dir}/" DESTINATION . USE_SOURCE_PERMISSIONS)
+  message(STATUS "drdds: using vendored ROSIDL artifacts (${_drdds_vendor_dir})")
+  return()
+endif()
+
 # Default to C99
 if(NOT CMAKE_C_STANDARD)
   set(CMAKE_C_STANDARD 99)

@@ -1,0 +1,23 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from drdds/msg/GamepadData.msg
+// generated code does not contain a copyright notice
+
+#include "drdds/msg/MetaType.idl"
+
+module drdds {
+  module msg {
+    struct GamepadData {
+      drdds::msg::MetaType header;
+
+      float left_axis_x;
+
+      float left_axis_y;
+
+      float right_axis_x;
+
+      float right_axis_y;
+
+      uint16 buttons;
+    };
+  };
+};

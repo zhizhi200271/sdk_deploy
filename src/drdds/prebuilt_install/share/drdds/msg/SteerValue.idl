@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from drdds/msg/SteerValue.msg
+// generated code does not contain a copyright notice
+
+
+module drdds {
+  module msg {
+    struct SteerValue {
+      float x;
+
+      float y;
+
+      float z;
+
+      float roll;
+
+      float pitch;
+
+      float yaw;
+    };
+  };
+};

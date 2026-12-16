@@ -62,6 +62,8 @@ INCREMENTAL=1 BUILD_PLATFORM=arm JOBS=4 bash scripts/build_s10_benchmark.sh
 | 全量编译中位数 | 69.854s | 10.145s | 14.52% |
 | 改参增量编译 | 32.719s | 0.904s | 2.76% |
 
+复现脚本烟测：7.741s。完整输出见 `evidence/script-build.log`，耗时见 `evidence/script-time.txt`。
+
 原始日志见 `evidence/`。
 
 ## 诚实边界
